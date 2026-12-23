@@ -9,3 +9,7 @@ Junior data analyst working in Excel, SQL, Power BI and Python. Management and I
 ## Skills
 
 Excel, SQL, Power BI, Python, SQLite, SAP, CRM
+
+## Contact
+
+karimyassermohamed@gmail.com
