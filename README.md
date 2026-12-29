@@ -4,10 +4,16 @@ Junior data analyst working in Excel, SQL, Power BI and Python. Management and I
 
 ## Experience
 
-**Fulfillment Operations Coordinator - Vodafone Egypt** (Sep 2025 - Jan 2026, Oct 2026 - present)
+**Fulfillment Operations Coordinator - Vodafone Egypt**
+
+Sep 2025 - Jan 2026, Oct 2026 - present
+
 Handles around 2,700 device shipments a month through Vodafone's internal warehouse and shipping systems.
 
-**Shift Supervisor - BIM Stores** (Jul 2026 - Sep 2026)
+**Shift Supervisor - BIM Stores**
+
+Jul 2026 - Sep 2026
+
 Ran daily store operations with a team of four and kept inventory records accurate in SAP.
 
 ## Education
